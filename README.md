@@ -261,4 +261,33 @@ EduPulse/
 ├── .gitignore
 
 └── README.md
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/Home.png)
+
+### Login
+![Login](screenshots/Login.png)
+
+### Register
+![Register](screenshots/Register.png)
+
+### Campaign Details
+![Campaign Details](screenshots/Campaign1.png)
+
+![Campaign Details](screenshots/Campaign2.png)
+
+### Create Campaign
+![Create Campaign](screenshots/Create%20Campaign.png)
+
+### Donor Dashboard
+![Donor Dashboard](screenshots/Donor%20Dashboard1.png)
+
+![Donor Dashboard](screenshots/Donor%20Dashboard2.png)
+
+### Notifications
+![Notifications](screenshots/Notifications.png)
+
+### Profile
+![Profile](screenshots/Profile.png)
 
