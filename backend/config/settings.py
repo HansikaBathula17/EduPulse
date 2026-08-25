@@ -26,6 +26,7 @@ SECRET_KEY = 'django-insecure-p0q%#&v*xnqc64d&)x7)hf&&k92s$j!u!m!3=0yzplgn@ngrj&
 DEBUG = True
 
 import os
+import dj_database_url
 
 ALLOWED_HOSTS = [
     "localhost",
@@ -95,18 +96,12 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
-
 DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.mysql",
-        "NAME": "edupulse_db",
-        "USER": "root",
-        "PASSWORD": "root",
-        "HOST": "localhost",
-        "PORT": "3306",
-    }
+    "default": dj_database_url.config(
+        default="mysql://root:root@localhost:3306/edupulse_db",
+        conn_max_age=600,
+    )
 }
-
 
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
