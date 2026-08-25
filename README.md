@@ -8,6 +8,9 @@ EduPulse is a full-stack crowdfunding platform designed to help individuals and 
 
 The platform allows users to create campaigns, make donations, comment on campaigns, receive notifications, manage profiles, and track fundraising activities through dedicated dashboards.
 
+## 🚀 Live Demo
+
+👉 [Open EduPulse Application](https://edu-pulse-qz6r.vercel.app)
 
 
 \## 🚀 Features
